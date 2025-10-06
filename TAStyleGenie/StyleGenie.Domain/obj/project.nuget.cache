@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "hJEL9hHK8WvT+xd70D+9V8qqonoj8LPhTmvZvQQRQ5dr8aTkNpMqcUGWmi9jtVMtRhLwcyDyrJLoE7tn6KaR3Q==",
+  "success": true,
+  "projectFilePath": "D:\\THIII\\CallApi\\TAkhonglamnua\\TAkhonglamnua\\EXEFinal\\TAStyleGenie\\StyleGenie.Domain\\StyleGenie.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\TLC\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\9.0.9\\microsoft.extensions.configuration.abstractions.9.0.9.nupkg.sha512",
+    "C:\\Users\\TLC\\.nuget\\packages\\microsoft.extensions.primitives\\9.0.9\\microsoft.extensions.primitives.9.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}

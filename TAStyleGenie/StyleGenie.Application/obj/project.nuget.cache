@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "/ynWKWAWY7a1usKekfIfcZRj1w2lxo5HBeB2HTrt/7DP0euXHHLQ6WcaqTFE4UbyoJiZi1SE6L1FqEPomkLNcw==",
+  "success": true,
+  "projectFilePath": "D:\\THIII\\CallApi\\TAkhonglamnua\\TAkhonglamnua\\EXEFinal\\TAStyleGenie\\StyleGenie.Application\\StyleGenie.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\TLC\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\9.0.9\\microsoft.extensions.configuration.abstractions.9.0.9.nupkg.sha512",
+    "C:\\Users\\TLC\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\9.0.9\\microsoft.extensions.dependencyinjection.9.0.9.nupkg.sha512",
+    "C:\\Users\\TLC\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.9\\microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512",
+    "C:\\Users\\TLC\\.nuget\\packages\\microsoft.extensions.primitives\\9.0.9\\microsoft.extensions.primitives.9.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}

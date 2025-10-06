@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\THIII\\CallApi\\TAkhonglamnua\\TAkhonglamnua\\EXEFinal\\TAStyleGenie\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B5F65F4-C69F-4C0B-B139-769ABC49FBED}|StyleGenie.Api\\StyleGenie.Api.csproj|d:\\thiii\\callapi\\takhonglamnua\\takhonglamnua\\exefinal\\tastylegenie\\stylegenie.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0B5F65F4-C69F-4C0B-B139-769ABC49FBED}|StyleGenie.Api\\StyleGenie.Api.csproj|solutionrelative:stylegenie.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B5F65F4-C69F-4C0B-B139-769ABC49FBED}|StyleGenie.Api\\StyleGenie.Api.csproj|d:\\thiii\\callapi\\takhonglamnua\\takhonglamnua\\exefinal\\tastylegenie\\stylegenie.api\\controllers\\stylesuggestionscontrollercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B5F65F4-C69F-4C0B-B139-769ABC49FBED}|StyleGenie.Api\\StyleGenie.Api.csproj|solutionrelative:stylegenie.api\\controllers\\stylesuggestionscontrollercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B5F65F4-C69F-4C0B-B139-769ABC49FBED}|StyleGenie.Api\\StyleGenie.Api.csproj|d:\\thiii\\callapi\\takhonglamnua\\takhonglamnua\\exefinal\\tastylegenie\\stylegenie.api\\controllers\\payoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B5F65F4-C69F-4C0B-B139-769ABC49FBED}|StyleGenie.Api\\StyleGenie.Api.csproj|solutionrelative:stylegenie.api\\controllers\\payoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B5F65F4-C69F-4C0B-B139-769ABC49FBED}|StyleGenie.Api\\StyleGenie.Api.csproj|d:\\thiii\\callapi\\takhonglamnua\\takhonglamnua\\exefinal\\tastylegenie\\stylegenie.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B5F65F4-C69F-4C0B-B139-769ABC49FBED}|StyleGenie.Api\\StyleGenie.Api.csproj|solutionrelative:stylegenie.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19AA7CA4-95CE-4082-841B-3A7DFF398F11}|StyleGenie.Application\\StyleGenie.Application.csproj|d:\\thiii\\callapi\\takhonglamnua\\takhonglamnua\\exefinal\\tastylegenie\\stylegenie.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19AA7CA4-95CE-4082-841B-3A7DFF398F11}|StyleGenie.Application\\StyleGenie.Application.csproj|solutionrelative:stylegenie.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B5F65F4-C69F-4C0B-B139-769ABC49FBED}|StyleGenie.Api\\StyleGenie.Api.csproj|d:\\thiii\\callapi\\takhonglamnua\\takhonglamnua\\exefinal\\tastylegenie\\stylegenie.api\\stylegenie.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0B5F65F4-C69F-4C0B-B139-769ABC49FBED}|StyleGenie.Api\\StyleGenie.Api.csproj|solutionrelative:stylegenie.api\\stylegenie.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C719463C-96F7-437B-A855-7CE282CEF4ED}|StyleGenie.Infrastructure\\StyleGenie.Infrastructure.csproj|d:\\thiii\\callapi\\takhonglamnua\\takhonglamnua\\exefinal\\tastylegenie\\stylegenie.infrastructure\\data\\models\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C719463C-96F7-437B-A855-7CE282CEF4ED}|StyleGenie.Infrastructure\\StyleGenie.Infrastructure.csproj|solutionrelative:stylegenie.infrastructure\\data\\models\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1046,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PayOSController.cs",
+              "DocumentMoniker": "D:\\THIII\\CallApi\\TAkhonglamnua\\TAkhonglamnua\\EXEFinal\\TAStyleGenie\\StyleGenie.Api\\Controllers\\PayOSController.cs",
+              "RelativeDocumentMoniker": "StyleGenie.Api\\Controllers\\PayOSController.cs",
+              "ToolTip": "D:\\THIII\\CallApi\\TAkhonglamnua\\TAkhonglamnua\\EXEFinal\\TAStyleGenie\\StyleGenie.Api\\Controllers\\PayOSController.cs",
+              "RelativeToolTip": "StyleGenie.Api\\Controllers\\PayOSController.cs",
+              "ViewState": "AQIAAOIAAAAAAAAAAAAUwO4AAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T19:29:53.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\THIII\\CallApi\\TAkhonglamnua\\TAkhonglamnua\\EXEFinal\\TAStyleGenie\\StyleGenie.Api\\Program.cs",
+              "RelativeDocumentMoniker": "StyleGenie.Api\\Program.cs",
+              "ToolTip": "D:\\THIII\\CallApi\\TAkhonglamnua\\TAkhonglamnua\\EXEFinal\\TAStyleGenie\\StyleGenie.Api\\Program.cs",
+              "RelativeToolTip": "StyleGenie.Api\\Program.cs",
+              "ViewState": "AQIAAD8AAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T19:16:45.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\THIII\\CallApi\\TAkhonglamnua\\TAkhonglamnua\\EXEFinal\\TAStyleGenie\\StyleGenie.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "StyleGenie.Application\\Class1.cs",
+              "ToolTip": "D:\\THIII\\CallApi\\TAkhonglamnua\\TAkhonglamnua\\EXEFinal\\TAStyleGenie\\StyleGenie.Application\\Class1.cs",
+              "RelativeToolTip": "StyleGenie.Application\\Class1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T19:05:37.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StyleSuggestionsControllerController.cs",
+              "DocumentMoniker": "D:\\THIII\\CallApi\\TAkhonglamnua\\TAkhonglamnua\\EXEFinal\\TAStyleGenie\\StyleGenie.Api\\Controllers\\StyleSuggestionsControllerController.cs",
+              "RelativeDocumentMoniker": "StyleGenie.Api\\Controllers\\StyleSuggestionsControllerController.cs",
+              "ToolTip": "D:\\THIII\\CallApi\\TAkhonglamnua\\TAkhonglamnua\\EXEFinal\\TAStyleGenie\\StyleGenie.Api\\Controllers\\StyleSuggestionsControllerController.cs",
+              "RelativeToolTip": "StyleGenie.Api\\Controllers\\StyleSuggestionsControllerController.cs",
+              "ViewState": "AQIAALEAAAAAAAAAAAAowNEAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T13:21:00.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\THIII\\CallApi\\TAkhonglamnua\\TAkhonglamnua\\EXEFinal\\TAStyleGenie\\StyleGenie.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "StyleGenie.Api\\appsettings.json",
+              "ToolTip": "D:\\THIII\\CallApi\\TAkhonglamnua\\TAkhonglamnua\\EXEFinal\\TAStyleGenie\\StyleGenie.Api\\appsettings.json",
+              "RelativeToolTip": "StyleGenie.Api\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-06T13:19:00.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StyleGenie.Api.csproj",
+              "DocumentMoniker": "D:\\THIII\\CallApi\\TAkhonglamnua\\TAkhonglamnua\\EXEFinal\\TAStyleGenie\\StyleGenie.Api\\StyleGenie.Api.csproj",
+              "RelativeDocumentMoniker": "StyleGenie.Api\\StyleGenie.Api.csproj",
+              "ToolTip": "D:\\THIII\\CallApi\\TAkhonglamnua\\TAkhonglamnua\\EXEFinal\\TAStyleGenie\\StyleGenie.Api\\StyleGenie.Api.csproj",
+              "RelativeToolTip": "StyleGenie.Api\\StyleGenie.Api.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-06T13:12:08.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Item.cs",
+              "DocumentMoniker": "D:\\THIII\\CallApi\\TAkhonglamnua\\TAkhonglamnua\\EXEFinal\\TAStyleGenie\\StyleGenie.Infrastructure\\Data\\Models\\Item.cs",
+              "RelativeDocumentMoniker": "StyleGenie.Infrastructure\\Data\\Models\\Item.cs",
+              "ToolTip": "D:\\THIII\\CallApi\\TAkhonglamnua\\TAkhonglamnua\\EXEFinal\\TAStyleGenie\\StyleGenie.Infrastructure\\Data\\Models\\Item.cs",
+              "RelativeToolTip": "StyleGenie.Infrastructure\\Data\\Models\\Item.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T12:59:57.025Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
